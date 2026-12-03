@@ -1,46 +1,73 @@
-Category Management System
+# Category Management System
 
-Project Overview
+A web-based application developed using Java and Spring Boot to manage product categories efficiently.
 
-The Category Management System is a web-based application developed using Java and Spring Boot. It provides a dashboard for managing categories.
+## Project Overview
 
-Technologies Used
+The Category Management System provides a simple dashboard to manage product categories. Users can add, view, update and delete category records.
+
+## Features
+
+- Dashboard with category statistics
+- Add new categories
+- View all categories
+- Edit existing categories
+- Delete categories with confirmation
+- Manage active and inactive category status
+- Database connectivity
+
+## Technologies Used
 
 - Java 21
 - Spring Boot
-- Maven
-- MySQL
+- Spring Data JPA
+- MySQL-compatible TiDB Cloud
 - HTML
 - CSS
 - Bootstrap 5
 - JavaScript
+- Maven
+- Eclipse IDE
+- Git and GitHub
+- Render
 
-Requirements
+## Project Requirements
 
 - Java JDK 21
 - Eclipse IDE
-- MySQL Server
-- MySQL Workbench
 - Maven
+- Internet connection
+- TiDB Cloud database configuration
 
-Database Setup
+## Live Application
 
-1. Open MySQL Workbench.
-2. Create a database named "category_management".
-3. Configure the database connection in "application.properties".
+https://category-management-system-1.onrender.com
 
-How to Run
+## GitHub Repository
 
-1. Clone or download this repository.
-2. Import the project into Eclipse as a Maven project.
-3. Configure the MySQL database.
-4. Run the Spring Boot application.
-5. Open the application in your browser.
+https://github.com/Ankita-Dhote/category-management-system
 
-Developer
+## Testing
 
-Ankita Dhote
+The following operations were tested successfully on the deployed application:
 
-Project Type
+- Add Category
+- Edit Category
+- Delete Category
+- View Categories
 
-Internship Project – Category Management
+## Deployment
+
+The application is deployed using Render and connected to a TiDB Cloud database.
+
+Database credentials are configured through environment variables and are not stored in the public repository.
+
+## Developed By
+
+*Ankita Maroti Dhote*
+
+Bachelor of Computer Applications (BCA)
+
+Shri Shivaji Science College, Nagpur
+
+Internship Organization: IT Vedant
